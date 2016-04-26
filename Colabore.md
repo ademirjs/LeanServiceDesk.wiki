@@ -1,0 +1,1 @@
+Acompanhe o [Backlog](https://trello.com/leanservicedesk/) e colabore puxando alguma atividade, escrevendo um user story ou testando nossas entregas.
